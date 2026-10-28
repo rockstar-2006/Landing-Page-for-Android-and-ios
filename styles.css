@@ -346,6 +346,10 @@ body {
     background: linear-gradient(135deg, #3ddc84, #07c160);
 }
 
+.windows-btn {
+    background: linear-gradient(135deg, #0078d4, #00a4ef);
+}
+
 .ios-btn {
     background: linear-gradient(135deg, #007aff, #5856d6);
 }
@@ -759,9 +763,9 @@ body {
 /* ===== DOWNLOAD CARDS ===== */
 .download-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 40px;
-    max-width: 900px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -800,6 +804,11 @@ body {
 .android-card:hover {
     border-color: var(--android);
     box-shadow: 0 30px 60px rgba(61, 220, 132, 0.3);
+}
+
+.windows-card:hover {
+    border-color: #0078d4;
+    box-shadow: 0 30px 60px rgba(0, 120, 212, 0.35);
 }
 
 .ios-card:hover {
